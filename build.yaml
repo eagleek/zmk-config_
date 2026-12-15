@@ -1,11 +1,11 @@
 include:
   # Left half: central
-  - board: nice_nano//zmk
+  - board: nice_nano_v2
     shield: split_k_left
     artifact-name: split_left
 
   # Right half: peripheral
-  - board: nice_nano//zmk
+  - board: nice_nano_v2
     shield: split_k_right
     artifact-name: split_right
 
