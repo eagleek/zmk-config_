@@ -1,0 +1,16 @@
+if SHIELD_SPLIT_K_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "split_k"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_SPLIT_K_LEFT
+
+if SHIELD_SPLIT_K_LEFT || SHIELD_SPLIT_K_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif # SHIELD_SPLIT_K_LEFT || SHIELD_SPLIT_K_RIGHT
