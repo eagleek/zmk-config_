@@ -1,4 +1,4 @@
-#include "split_k2.dtsi"
+#include "split_k.dtsi"
 
 / {
 };

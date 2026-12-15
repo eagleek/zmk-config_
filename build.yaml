@@ -10,6 +10,6 @@ include:
     artifact-name: split_right
 
   # Optional: clear Bluetooth pairing/settings
-  - board: nice_nano//zmk
+  - board: nice_nano_v2
     shield: settings_reset
     artifact-name: fansplit_settings_reset
