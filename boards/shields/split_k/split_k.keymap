@@ -25,7 +25,7 @@
                 &kp N   &kp M   &kp COMMA &kp DOT &kp FSLH
 
                 /* Thumb clusters */
-                &kp LCTRL &kp LALT &kp LGUI &mo 2 &kp TAB
+                &kp LCTRL &kp LALT &kp LGUI &mo 1 &kp TAB
                 &kp SPACE &kp BSPC &kp RET &kp RSHFT &mo 1
             >;
         };
