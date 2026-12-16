@@ -55,28 +55,3 @@
                 &kp SPACE &kp BSPC &kp RET &kp RSHFT &bt BT_SEL 0
             >;
         };
-
-/* ==================================
- * LAYER 2: TECH / MAINTENANCE
- * ================================== */
-
-		tech_layer {
-		    display-name = "TECH";
-
-		    bindings = <
-			        /* Bluetooth controls */
-					&bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_NXT &bt BT_PRV
-					&bt BT_DISC &bt BT_CLR_ALL &none &none &none
-
-					/* System controls */
-					&sys_reset &bootloader &none &none &none
-					&none &none &none &none &none
-
-					/* Unused positions */
-					&none &none &none &none &none
-					&none &none &none &none &none
-					>;
-		};
-    };
-};
-
