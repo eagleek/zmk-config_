@@ -55,3 +55,5 @@
                 &kp SPACE &kp BSPC &kp RET &kp RSHFT &bt BT_SEL 0
             >;
         };
+	};
+};
